@@ -1,0 +1,15 @@
+requests
+pandas
+SQLAlchemy
+matplotlib
+seaborn
+plotly
+streamlit
+openai
+textblob
+vaderSentiment
+feedparser
+beautifulsoup4
+fpdf
+spacy
+nltk
